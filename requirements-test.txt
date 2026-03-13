@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=7.0
+pytest-timeout>=2.1
+microcks-testcontainers @ git+https://github.com/Caesarsage/microcks-testcontainers-python.git
