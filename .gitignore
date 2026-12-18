@@ -17,3 +17,6 @@ venv/
 .idea/
 .vscode/
 *.swp
+
+# Tooling caches
+.cache/
